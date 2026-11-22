@@ -183,10 +183,6 @@ class ImageData(Image):
         """ Get the bytes data of the image. """
         return self._exiv2api_image.get_bytes()
 
-    def close(self):
-        """ This method has been deprecated. """
-        pass
-
 
 def registerNs(namespace: str, prefix: str):
     """ Register a XMP namespace with prefix. Sample:
